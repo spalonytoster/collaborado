@@ -1,0 +1,6 @@
+# Host tooling only. The app runs on Meteor 1.4.2.1's own Node 4.6 and npm
+# (see RUNNING.md), so install dependencies with the bundled npm, never pnpm:
+# Meteor 1.4's resolver needs a flat npm node_modules tree.
+[tools]
+node = "26.13.0"
+pnpm = "12.23.0"
