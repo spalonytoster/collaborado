@@ -35,4 +35,4 @@ if [ ! -d "$APP_DIR/node_modules" ]; then
   ( cd "$APP_DIR" && "$METEOR_DIR/meteor" npm install )
 fi
 
-exec "$METEOR_DIR/meteor" run --port 127.0.0.1:3100
+exec "$METEOR_DIR/meteor" run --port 3100

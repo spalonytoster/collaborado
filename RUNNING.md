@@ -10,12 +10,13 @@ its own dev bundle. Nothing is ported.
 scripts/run-local.sh
 ```
 
-Serves the app at <http://127.0.0.1:3100/>. Logs go to stdout.
+Serves the app at <http://della.internal:3100/> (and on any interface, port
+3100). Logs go to stdout.
 
 Nothing needs to be installed on the host beforehand: the script downloads the
 official Meteor 1.4.2.1 bootstrap tarball into `~/.cache/collaborado-runtime`
 (override with `COLLABORADO_RUNTIME`), installs the npm dependencies with the
-bundled npm, and starts `meteor run --port 127.0.0.1:3100`. The app's MongoDB
+bundled npm, and starts `meteor run --port 3100`. The app's MongoDB
 instance is started by the Meteor tool itself on 127.0.0.1:3101 with its data
 in `.meteor/local/db` (git-ignored), so the seeded groups/channels/posts and
 any accounts you create persist between restarts.
